@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Ruffian — an experimental programming language for computational physics and scientific computing.">
+        <title>Ruffian Programming Language</title>
+        <link rel="icon" href="assets/logo.png">
+        <link rel="stylesheet" href="stylesheet.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+        <header class="banner">
+
+            <div class="container banner-inner">
+    
+                <img class="hero-logo"
+                     src="assets/logo.png"
+                     alt="Ruffian logo">
+    
+                <h1>The Ruffian<br>Programming Language</h1>
+    
+                <p class="tagline">
+                    An experimental programming language for
+                    computational physics and scientific computing.
+                </p>
+    
+                <a class="button primary" href="#about">
+                    About Ruffian
+                </a>
+    
+                <a class="button" href="#example">
+                    Language Overview
+                </a>
+    
+            </div>
+    
+            <div class="photo-credit">
+                <a href="">
+                    NGC 3324 — NASA, ESA, CSA, STScI
+                </a>
+            </div>
+    
+        </header>
+    
+        <div class="release-bar">
+            <div class="container release-content">
+                <span>
+                    <strong>v0.0.3</strong>
+                    &nbsp; | &nbsp; Experimental development
+                </span>
+    
+                <a href="#development">
+                    Development updates &raquo;
+                </a>
+            </div>
+        </div>
+    
+        <main class="container">
+    
+            <section class="intro" id="about">
+    
+                <div>
+                    <h2>What is Ruffian?</h2>
+    
+                    <p>
+                        Ruffian is an experimental programming language
+                        investigating the representation and computation
+                        of physical systems.
+                    </p>
+    
+                    <p>
+                        The project explores language design for
+                        numerical methods, computational optics,
+                        particle physics, and scientific simulations.
+                    </p>
+    
+                    <p>
+                        The compiler frontend is being developed in Rust.
+                        LLVM is currently under consideration as a
+                        potential backend for native code generation.
+                    </p>
+    
+                    <p>
+                        Ruffian is in its early development stage
+                        and is not yet intended for production use.
+                    </p>
+                </div>
+    
+                <div id="example">
+    
+                    <div class="code-window">
+    
+                        <div class="code-header">
+                            kinetic_energy.rf
+                        </div>
+    
+                        <pre><code><span class="comment">// Classical kinetic energy</span>
+    
+    <span class="keyword">let</span> m = <span class="number">2.0</span>;
+    <span class="keyword">let</span> v = <span class="number">3.0</span>;
+    
+    <span class="keyword">let</span> E = <span class="number">0.5</span> * m * v * v;
+    
+    <span class="function">shout</span>(E);</code></pre>
+    
+                        <div class="code-output">
+                            Expected output: 9
+                        </div>
+    
+                    </div>
+    
+                    <p style="font-size:13px; color:#626870;">
+                        Experimental Ruffian syntax.
+                        The language specification is subject to change.
+                    </p>
+    
+                </div>
+    
+            </section>
+    
+            <section class="objectives">
+    
+                <h2>Research and Design Objectives</h2>
+    
+                <div class="columns">
+    
+                    <div>
+                        <h3>Computational Physics</h3>
+    
+                        <p>
+                            Investigate language-level abstractions for
+                            numerical computation, physical models,
+                            and scientific simulations.
+                        </p>
+                    </div>
+    
+                    <div>
+                        <h3>Compiler Architecture</h3>
+    
+                        <p>
+                            Develop a compiled language with a Rust
+                            frontend and investigate LLVM-based
+                            optimization and native execution.
+                        </p>
+                    </div>
+    
+                    <div>
+                        <h3>Matter and Field</h3>
+    
+                        <p>
+                            Explore a computational architecture that
+                            distinguishes matter-based and field-based
+                            representations of physical systems.
+                        </p>
+                    </div>
+    
+                </div>
+    
+            </section>
+    
+            <section class="development" id="development">
+    
+                <div>
+    
+                    <h2>Development News</h2>
+    
+                    <article class="news-entry">
+                        <time datetime="2026-12-08">
+                            December 8, 2026
+                        </time>
+    
+                        <h3>Parser Development</h3>
+    
+                        <p>
+                            Work continues on recursive descent parsing,
+                            operator precedence, and AST integration.
+                            LLVM IR generation is being investigated.
+                        </p>
+                    </article>
+    
+                    <article class="news-entry">
+                        <time datetime="2026-12-06">
+                            December 6, 2026
+                        </time>
+    
+                        <h3>Abstract Syntax Tree</h3>
+    
+                        <p>
+                            Initial AST structures and associated
+                            unit tests completed.
+                        </p>
+                    </article>
+    
+                    <article class="news-entry">
+                        <time datetime="2026-11-29">
+                            November 29, 2026
+                        </time>
+    
+                        <h3>Ruffian v0.0.3</h3>
+    
+                        <p>
+                            Lexer development and regression testing.
+                        </p>
+                    </article>
+    
+                </div>
+    
+                <div id="roadmap">
+    
+                    <h2>Development Status</h2>
+    
+                    <table class="status-table">
+    
+                        <tr>
+                            <td>Lexer</td>
+                            <td class="complete">Complete</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Abstract syntax tree</td>
+                            <td class="complete">Complete</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Parser</td>
+                            <td class="progress">In progress</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Semantic analysis</td>
+                            <td class="planned">Planned</td>
+                        </tr>
+    
+                        <tr>
+                            <td>LLVM IR generation</td>
+                            <td class="planned">Under evaluation</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Native compilation</td>
+                            <td class="planned">Planned</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Scientific libraries</td>
+                            <td class="planned">Planned</td>
+                        </tr>
+    
+                        <tr>
+                            <td>Matter–field architecture</td>
+                            <td class="planned">Research</td>
+                        </tr>
+    
+                    </table>
+    
+                </div>
+    
+            </section>
+    
+        </main>
+        <footer class="site-footer">
+        
+            <div class="footer-content">
+        
+                <div class="footer-section">
+        
+                    <div class="footer-brand">
+                        <img src="assets/logo.png" alt="Ruffian logo">
+                        <h3>The Ruffian Project</h3>
+                    </div>
+        
+                    <p>
+                        An independent programming language
+                        development and computational physics project.
+                    </p>
+        
+                    <p>Established November 2026.</p>
+        
+                </div>
+        
+                <div class="footer-section">
+                    <h4>Language</h4>
+        
+                    <ul>
+                        <li><a href="#about">Overview</a></li>
+                        <li><a href="#example">Syntax</a></li>
+                        <li><a href="#roadmap">Roadmap</a></li>
+                    </ul>
+                </div>
+        
+                <div class="footer-section">
+                    <h4>Development</h4>
+        
+                    <ul>
+                        <li><a href="#development">Project News</a></li>
+                        <li>
+                            <a href="https://llvm.org/docs/tutorial/">
+                                LLVM Reference
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+        
+                <div class="footer-section">
+                    <h4>Connect</h4>
+        
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://github.com/charleskarl-ik347"
+                               target="_blank"
+                               rel="noopener noreferrer">
+        
+                                <i class="fab fa-github"></i>
+                                GitHub
+        
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://charleskarl-ik347.github.io/" target="_blank">
+                                <i class="fa-solid fa-globe"></i> Personal Website
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+        
+            </div>
+        
+            <div class="footer-bottom">
+        
+                <p>&copy; 2026 Charles (K@sak). All rights reserved.</p>
+        
+                <p class="motto">
+                    <em>“Curiosity in motion.”</em>
+                </p>
+        
+            </div>
+        
+        </footer>
+        
+    </body>
+</html>
